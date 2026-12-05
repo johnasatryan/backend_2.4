@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Fragment Example</title>
+  <style>
+    /* Optional: makes the jump smooth instead of instant */
+    html {
+      scroll-behavior: smooth;
+    }
+    section {
+      height: 600px; /* Added height just to demonstrate scrolling */
+      border-bottom: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Links using # fragments -->
+  <nav>
+    <a href="#features">Jump to Features</a> |
+    <a href="#pricing">Jump to Pricing</a> |
+    <a href="#faq">Jump to FAQ</a>
+  </nav>
+
+  <!-- Target Sections with matching id attributes -->
+  <section id="features">
+    <h2>Features</h2>
+    <p>Details about product features...</p>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <p>Details about pricing plans...</p>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <p>Frequently asked questions...</p>
+    <!-- Jumping back to the top -->
+    <a href="#top">Back to Top</a>
+  </section>
+
+</body>
+</html>
